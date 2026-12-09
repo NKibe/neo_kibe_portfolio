@@ -5,18 +5,36 @@
   "dependencies": {
     "expo": "~58.1.2",
     "expo-status-bar": "~58.0.6",
+    "express": "^5.3.0",
     "react": "19.3.0",
     "react-native": "0.88.2"
   },
   "devDependencies": {
+    "@react-native/jest-preset": "^0.88.2",
+    "@types/express": "^5.0.6",
+    "@types/jest": "30.0.0",
+    "@types/node": "^26.6.11",
     "@types/react": "~19.3.0",
+    "@types/supertest": "^7.2.1",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "jest": "~30.5.2",
+    "jest-expo": "~58.0.16",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
     "typescript": "~6.0.3"
   },
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "lint": "expo lint",
+    "test": "jest",
+    "start:api": "tsx api/server.ts"
+  },
+  "jest": {
+    "preset": "jest-expo"
   },
   "private": true
 }
