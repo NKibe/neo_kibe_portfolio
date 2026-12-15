@@ -1139,17 +1139,6 @@
     invariant "^2.2.4"
     jest-worker "^29.7.0"
 
-"@expo/metro-runtime@~58.0.19":
-  version "58.0.19"
-  resolved "https://registry.yarnpkg.com/@expo/metro-runtime/-/metro-runtime-58.0.19.tgz#1e16ccbff20661ae7c3c63efc69339c2efe27e7a"
-  integrity sha512-79sGaqzMJMXGoMg0wMlv3VyE+6ZgTVgRr0mQyb/XvDuu1RsfAiQUqOV++RBdcu0bTQUO2J35/PA9fFWH3VBLbg==
-  dependencies:
-    "@expo/log-box" "^58.0.16"
-    anser "^1.4.9"
-    pretty-format "^29.7.0"
-    stacktrace-parser "^0.1.10"
-    whatwg-fetch "^3.0.0"
-
 "@expo/metro@~58.1.1":
   version "58.1.1"
   resolved "https://registry.yarnpkg.com/@expo/metro/-/metro-58.1.1.tgz#d036830b5143d3338c7eb91be375a4cdeba745fa"
@@ -4026,11 +4015,6 @@ expo-server@^58.1.1:
   resolved "https://registry.yarnpkg.com/expo-server/-/expo-server-58.1.1.tgz#3a61352d254ebb5b01d40f1adbce025cc75b24b4"
   integrity sha512-8ide8YcjOorxVBgTDokQwtq0u3etk/a01pixnosN3SdNVNerDsx3EwoQM47WYUSEn7KEQFh8r85auyvYRkbyQQ==
 
-expo-status-bar@~58.0.6:
-  version "58.0.6"
-  resolved "https://registry.yarnpkg.com/expo-status-bar/-/expo-status-bar-58.0.6.tgz#120865dde6673c40fb95871f3e01590726a3074d"
-  integrity sha512-gIIWZtPJlLmVBpsEfNxVZ+w0K0vahcVUxtqEt+JyaZ62hONFljnNVf4OCGUPu6dEaR+Tur9/EkkfYf+Gwynuag==
-
 expo@~58.1.3:
   version "58.1.3"
   resolved "https://registry.yarnpkg.com/expo/-/expo-58.1.3.tgz#d3b02446194db5b8b5f96f0bc5f741e690048ea2"
@@ -5970,7 +5954,22 @@ metro-runtime@0.88.2:
     "@babel/runtime" "^7.25.0"
     flow-enums-runtime "^0.0.6"
 
-metro-source-map@0.87.3, metro-source-map@0.88.2, metro-source-map@^0.87.1:
+metro-source-map@0.87.3, metro-source-map@^0.87.1:
+  version "0.87.3"
+  resolved "https://registry.yarnpkg.com/metro-source-map/-/metro-source-map-0.87.3.tgz#7425e196d7fccb64b4fa19c12f141cd7d89a4c80"
+  integrity sha512-kvgC0nIP1emXDiMLhmcy1AOxZrfPMWxrvYqOMNVXvKbObtakGXqu60WpeSVlzo3VBfXCMmZDBz1SvsP80Ug+kQ==
+  dependencies:
+    "@babel/core" "^7.25.2"
+    "@babel/traverse" "^7.29.10"
+    "@babel/types" "^7.29.8"
+    flow-enums-runtime "^0.0.6"
+    invariant "^2.2.4"
+    metro-symbolicate "0.87.3"
+    nullthrows "^1.1.1"
+    ob1 "0.87.3"
+    source-map "^0.5.6"
+
+metro-source-map@0.88.2:
   version "0.88.2"
   resolved "https://registry.yarnpkg.com/metro-source-map/-/metro-source-map-0.88.2.tgz#f5a51767ccc4041a1b80dc14998c03b2436dc3a6"
   integrity sha512-V4uPd/rWFWwyPo39r8IioSHOPWphN9nk+3DYIGxREyXqBeOaIqH32PSoJBnyuMtEvIjldTrZwg2o4PJrYDx1rA==
@@ -5986,7 +5985,19 @@ metro-source-map@0.87.3, metro-source-map@0.88.2, metro-source-map@^0.87.1:
     ob1 "0.88.2"
     source-map "^0.5.6"
 
-metro-symbolicate@0.87.3, metro-symbolicate@0.88.2:
+metro-symbolicate@0.87.3:
+  version "0.87.3"
+  resolved "https://registry.yarnpkg.com/metro-symbolicate/-/metro-symbolicate-0.87.3.tgz#3b4e3510409d7f76cdaf257de0311e4fa78a7b2a"
+  integrity sha512-koHM4gA6iE7OSYACKvJCg/N/9QK6i7vrA3l4gMKtK1Z7XfQVixtWiUTqf+XTkGdVTjioHmlTF/MmG+BmfL301w==
+  dependencies:
+    flow-enums-runtime "^0.0.6"
+    invariant "^2.2.4"
+    metro-source-map "0.87.3"
+    nullthrows "^1.1.1"
+    source-map "^0.5.6"
+    vlq "^1.0.0"
+
+metro-symbolicate@0.88.2:
   version "0.88.2"
   resolved "https://registry.yarnpkg.com/metro-symbolicate/-/metro-symbolicate-0.88.2.tgz#32ff0e7fe4a67614f53b11e30b02ad87d251cea2"
   integrity sha512-/FrFjI8UR1QR/FOD+UJgEn5CMnT/jGA8Xusn19Lt1ZgJrTt9F9Ht437cLnHudsQRy72jXzDGuaZdAG6Q/QPASw==
@@ -6346,6 +6357,13 @@ nwsapi@^2.2.16:
   version "2.2.28"
   resolved "https://registry.yarnpkg.com/nwsapi/-/nwsapi-2.2.28.tgz#f958de0c1ad3fc7c2575a3adb4a802e64587b094"
   integrity sha512-IlVB7OS7qrOsVYlpnFIkETjMwT9jwvmocJmmM+GZU/PAB3uGi9Ezd7vcWhWBUnSc0ya4ppmQITOyP1ez9gg8cg==
+
+ob1@0.87.3:
+  version "0.87.3"
+  resolved "https://registry.yarnpkg.com/ob1/-/ob1-0.87.3.tgz#4e5a000342afd3398a362621e1c0dff5a5edbe1d"
+  integrity sha512-g3UMN6od3PKhcpNFKZ1tj4pVFMHcipEGLiUdyGbm5yAQAwSvZA5VQBpvoyC2y8s1oFZ5oTknFxxEFaYPRi2M+Q==
+  dependencies:
+    flow-enums-runtime "^0.0.6"
 
 ob1@0.88.2:
   version "0.88.2"
