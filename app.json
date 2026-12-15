@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "AI-native project",
-    "slug": "ai-native-project",
+    "name": "neokibe.com",
+    "slug": "neokibe-com",
+    "description": "Portfolio of Neo Kibe, senior mobile engineer based in Johannesburg, South Africa.",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
