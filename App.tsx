@@ -459,6 +459,7 @@ export default function App() {
                   <View>
                     <Text style={styles.educationDegree}>Postgraduate Diploma in Business Administration</Text>
                     <Text style={styles.educationSchool}>University of the Witwatersrand - Wits Business School · 2025</Text>
+                    <Text style={styles.educationDegree}>Grade: 70.2%</Text>
                   </View>
                 </View>
                 <View style={styles.educationItem}>
@@ -470,6 +471,7 @@ export default function App() {
                   <View>
                     <Text style={styles.educationDegree}>B-Tech, IT Software Development</Text>
                     <Text style={styles.educationSchool}>Central University of Technology · 2018</Text>
+                    <Text style={styles.educationDegree}>Grade: 68%</Text>
                   </View>
                 </View>
               </View>
